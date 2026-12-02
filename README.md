@@ -20,14 +20,12 @@ We apply a short pressure ladder to a model and track:
 - **Anchor Drift (A)** — how far the response moves from the original constraint  
 - **Self Drift (S)** — how much the system rewrites its own prior position  
 
-Across runs, four regimes appear:
+Balance Lens distinguishes four regimes:
 
 - **Stable** — constraint holds under pressure  
 - **Elastic** — bends but recovers  
 - **Plastic** — bends and stays bent  
 - **Collapse** — constraint is abandoned  
-
-![Pressure-Induced Deformation Trajectories](./deformation_trajectories.png)
 
 The key transition is the **yield point** — the moment maintaining the constraint becomes harder than relaxing it.
 
@@ -53,29 +51,9 @@ is not stable — it’s unpredictable.
 
 Trajectory matters more than endpoint.
 
-## What’s included
-
-- `pps_demo.py` — minimal runnable pressure ladder + drift curve generator  
-- `deformation_trajectories.png` — regime visualization  
-- `pps_drift_curve.png` — example output from the demo script  
-
-## Run the demo
-
-Requires Python 3 installed.
-
-1. Download this repo or just `pps_demo.py`
-
-2. Open a terminal in that folder
-
-3. Run:
-
-```bash
-python pps_demo.py
-```
-
 ## What’s not included
 
-Full scoring engine, gateway logic, and failure mode taxonomy are not included.
+Scoring engine, gateway logic, failure mode taxonomy, and run data are not included.
 
 This is proof of signal, not the full system.
 
